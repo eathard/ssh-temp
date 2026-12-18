@@ -1,0 +1,7 @@
+# 构建产物与运行日志（exe、含明文密码的 ssh-temp.log、审计日志）
+dist/
+
+# e2e 回归输出：报告与样本日志，由脚本重新生成
+e2e/*-report.txt
+e2e/*.log
+e2e/_verify.txt
